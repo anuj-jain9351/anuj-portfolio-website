@@ -27,18 +27,18 @@ function Projects() {
   }, []);
 
   const projects = [
-    { img: bg,
-      title: "E-Commerce Website",
-      live:"https://product-dashboard-react1.netlify.app/",
-      github:"https://github.com/anuj-jain9351"  
+    { img: car,
+      title: "eco-style-shop",
+      live:"https://eco-style-shop.netlify.app/",
+      github:"https://github.com/anuj-jain9351/eco-style-shop-in-react"  
     },
     { img: food, 
       title: "Food Website",
       live:"https://food-website-zomato.netlify.app/",
       github:"https://github.com/anuj-jain9351" 
      },
-    { img: car, 
-      title: "Car Showcase Website", 
+    { img: bg, 
+      title: "Portfolio website", 
       live:"https://stirring-manatee-f6fecf.netlify.app/",
       github:"https://github.com/anuj-jain9351" 
     }
